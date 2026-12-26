@@ -46,3 +46,7 @@ In XAML, one `xmlns` reaches every widget:
 ```xml
 xmlns:smr="https://github.com/startbits/SumireCraft.Maui"
 ```
+
+The URI only names the library; nothing is downloaded from it. It stays the same through every 1.x
+release and changes in 2.0.0
+([Planned for 2.0](https://github.com/startbits/SumireCraft.Maui#planned-for-20)).
